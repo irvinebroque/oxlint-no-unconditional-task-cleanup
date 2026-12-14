@@ -1,0 +1,44 @@
+{
+  "name": "oxlint-no-unconditional-task-cleanup",
+  "version": "0.1.0",
+  "description": "Oxlint plugin that flags unconditional map.delete(key) in finally after storing an async task under the same key.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-no-unconditional-task-cleanup.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-no-unconditional-task-cleanup#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-no-unconditional-task-cleanup/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "concurrency",
+    "async",
+    "race-condition",
+    "single-flight",
+    "map",
+    "finally"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
